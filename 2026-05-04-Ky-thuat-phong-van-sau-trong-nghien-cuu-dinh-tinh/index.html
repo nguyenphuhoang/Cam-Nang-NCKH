@@ -1,0 +1,431 @@
+
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Tổng hợp tài liệu hướng dẫn Nghiên cứu khoa học từ tác giả Phạm Thu">
+      
+      
+        <meta name="author" content="Phạm Thu">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>KỸ THUẬT PHỎNG VẤN SÂU TRONG NGHIÊN CỨU ĐỊNH TÍNH: PHƯƠNG PHÁP CHUYỂN HÓA DỮ LIỆU NGÔN NGỮ THÀNH TRI THỨC HỌC THUẬT - Cẩm Nang Nghiên cứu Khoa học</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ky-thuat-phong-van-sau-trong-nghien-cuu-inh-tinh-phuong-phap-chuyen-hoa-du-lieu-ngon-ngu-thanh-tri-thuc-hoc-thuat" class="md-skip">
+          Bỏ qua
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Đầu trang">
+    <a href=".." title="Cẩm Nang Nghiên cứu Khoa học" class="md-header__button md-logo" aria-label="Cẩm Nang Nghiên cứu Khoa học" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Cẩm Nang Nghiên cứu Khoa học
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              KỸ THUẬT PHỎNG VẤN SÂU TRONG NGHIÊN CỨU ĐỊNH TÍNH: PHƯƠNG PHÁP CHUYỂN HÓA DỮ LIỆU NGÔN NGỮ THÀNH TRI THỨC HỌC THUẬT
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Tìm kiếm" placeholder="Tìm kiếm" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Tìm kiếm">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Xoá" aria-label="Xoá" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Thanh điều hướng" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Cẩm Nang Nghiên cứu Khoa học" class="md-nav__button md-logo" aria-label="Cẩm Nang Nghiên cứu Khoa học" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Cẩm Nang Nghiên cứu Khoa học
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trang chủ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Pham_Thu_MOC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bản đồ Bài viết
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Mục lục">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Mục lục
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#thach-thuc-cua-su-hoi-hot-va-bay-giao-tiep-xa-giao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Thách thức của sự hời hợt và bẫy giao tiếp xã giao
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ky-thuat-goi-mo-va-nghe-thuat-khai-thac-tang-sau-tam-ly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kỹ thuật gợi mở và nghệ thuật khai thác tầng sâu tâm lý
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tinh-khach-quan-va-rao-can-tu-nhung-cau-hoi-dan-dat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tính khách quan và rào cản từ những câu hỏi dẫn dắt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quy-trinh-ma-hoa-du-lieu-chuyen-hoa-loi-noi-thanh-cac-pham-tru-ly-luan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quy trình mã hóa dữ liệu: Chuyển hóa lời nói thành các phạm trù lý luận
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ket-luan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kết luận
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ky-thuat-phong-van-sau-trong-nghien-cuu-inh-tinh-phuong-phap-chuyen-hoa-du-lieu-ngon-ngu-thanh-tri-thuc-hoc-thuat">KỸ THUẬT PHỎNG VẤN SÂU TRONG NGHIÊN CỨU ĐỊNH TÍNH: PHƯƠNG PHÁP CHUYỂN HÓA DỮ LIỆU NGÔN NGỮ THÀNH TRI THỨC HỌC THUẬT</h1>
+<p>Trong hệ thống phương pháp luận của nghiên cứu định tính, phỏng vấn sâu được coi là một trong những công cụ quan trọng nhất để khai thác thế giới quan và trải nghiệm phức hợp của con người. Tuy nhiên, một thực trạng phổ biến trong giới sinh viên mới tiếp cận nghiên cứu là sự nhầm lẫn giữa một buổi phỏng vấn khoa học và một cuộc trò chuyện thông thường. Việc thiếu hụt kỹ thuật điều phối khiến dữ liệu thu về chỉ dừng lại ở mức độ hời hợt, rời rạc và không đủ chiều sâu để phục vụ cho các phân tích lý thuyết chuyên sâu. Một nhà nghiên cứu thực thụ cần hiểu rằng phỏng vấn sâu là một quá trình tương tác có mục đích, đòi hỏi sự kết hợp nhuần nhuyễn giữa tư duy phản biện và khả năng thấu cảm để bóc tách những tầng nghĩa ẩn giấu sau ngôn từ của khách thể.</p>
+<h2 id="thach-thuc-cua-su-hoi-hot-va-bay-giao-tiep-xa-giao">Thách thức của sự hời hợt và bẫy giao tiếp xã giao</h2>
+<p>Sai lầm cốt lõi thường bắt nguồn từ việc người nghiên cứu không xác định rõ ranh giới giữa việc thu thập thông tin và việc tán gẫu. Khi bắt đầu một buổi phỏng vấn, sinh viên thường có xu hướng bám sát bảng câu hỏi một cách máy móc hoặc để cuộc đối thoại trôi đi theo những câu chuyện ngoài lề không liên quan đến mục tiêu nghiên cứu. Việc đặt ra những câu hỏi đóng chỉ nhận lại các câu trả lời ngắn gọn như có hoặc không sẽ triệt tiêu hoàn toàn không gian chia sẻ của đối tượng.</p>
+<p>Hệ quả trực tiếp của vấn đề này là sự xuất hiện của những dữ liệu mỏng. Khi dữ liệu thô thiếu đi những mô tả chi tiết và những biểu đạt cảm xúc thực thụ, nhà nghiên cứu sẽ gặp bế tắc trong việc đối soát thực tế với các khung lý thuyết hiện hữu. Điều này khiến cho phần thảo luận kết quả trong bài nghiên cứu trở nên yếu ớt, thiếu tính thuyết phục và dễ dàng bị bác bỏ bởi các hội đồng chuyên môn do không chứng minh được tính mới hoặc tính sâu sắc của vấn đề.</p>
+<h2 id="ky-thuat-goi-mo-va-nghe-thuat-khai-thac-tang-sau-tam-ly">Kỹ thuật gợi mở và nghệ thuật khai thác tầng sâu tâm lý</h2>
+<p>Để nâng tầm một buổi phỏng vấn lên mức độ học thuật, người nghiên cứu phải làm chủ kỹ thuật gợi mở. Đây không chỉ là việc đặt thêm câu hỏi, mà là khả năng nhận diện các từ khóa quan trọng trong câu trả lời của đối tượng để thực hiện các bước truy vấn tiếp theo. Thay vì bằng lòng với những giải thích bề mặt, nhà nghiên cứu cần khéo léo yêu cầu đối tượng đào sâu vào lý do tại sao họ lại có những hành vi hoặc cảm xúc như vậy.</p>
+<p>Quy trình gợi mở đòi hỏi sự tập trung tuyệt đối vào những ẩn ý trong lời kể. Khi đối tượng nhắc đến một khái niệm trừu tượng, người nghiên cứu cần đề nghị họ cung cấp các ví dụ cụ thể từ trải nghiệm thực tế. Việc đi từ cái chung đến cái riêng, từ lý thuyết đến những lát cắt đời thường sẽ giúp thu về những dữ liệu có tính xác thực cao. Đặc biệt, người nghiên cứu cần chú ý đến những khoảng lặng, những sự ngập ngừng hoặc những thay đổi trong tông giọng, bởi đây thường là dấu hiệu của những vùng ký cứ hoặc cảm xúc quan trọng cần được khai phá thêm.</p>
+<h2 id="tinh-khach-quan-va-rao-can-tu-nhung-cau-hoi-dan-dat">Tính khách quan và rào cản từ những câu hỏi dẫn dắt</h2>
+<p>Một chuẩn mực khắt khe trong phỏng vấn định tính là việc duy trì sự trung lập tuyệt đối của người nghiên cứu. Sinh viên thường vô tình đưa các định kiến hoặc kỳ vọng cá nhân vào câu hỏi, tạo thành những câu hỏi dẫn dắt khiến đối tượng trả lời theo hướng mà người nghiên cứu mong muốn. Hành vi này không chỉ làm sai lệch dữ liệu mà còn vi phạm đạo đức nghiên cứu, biến công trình khoa học thành một sự áp đặt chủ quan.</p>
+<p>Để đảm bảo tính khách quan, người nghiên cứu cần sử dụng các câu hỏi mở hoàn toàn, cho phép đối tượng tự do kiến tạo câu trả lời dựa trên lăng kính của chính họ. Kỹ thuật im lặng chiến thuật cũng cần được áp dụng đúng lúc. Thay vì vội vàng lấp đầy những khoảng trống trong cuộc đối thoại bằng các câu hỏi mới, việc giữ im lặng một cách tinh tế sẽ tạo ra áp lực tâm lý nhẹ nhàng, thúc đẩy đối tượng phải suy nghĩ sâu hơn và chia sẻ những chi tiết mà ban đầu họ định bỏ qua. Nhà nghiên cứu đóng vai trò là một người gương soi, phản chiếu lại những ý tưởng của đối tượng để họ tự làm rõ hơn quan điểm của mình.</p>
+<h2 id="quy-trinh-ma-hoa-du-lieu-chuyen-hoa-loi-noi-thanh-cac-pham-tru-ly-luan">Quy trình mã hóa dữ liệu: Chuyển hóa lời nói thành các phạm trù lý luận</h2>
+<p>Công việc của một nhà nghiên cứu không kết thúc sau khi tắt máy ghi âm. Bước quan trọng nhất để tạo ra giá trị học thuật là quy trình phân tích nội dung thông qua việc mã hóa dữ liệu. Một bản gỡ băng dài hàng chục trang sẽ trở nên vô giá trị nếu người nghiên cứu chỉ trích dẫn lời nói một cách ngẫu hứng mà không có sự liên kết hệ thống.</p>
+<p>Quy trình này thường được thực hiện qua ba giai đoạn chặt chẽ. Đầu tiên là mã hóa sơ cấp, nơi người nghiên cứu gắn nhãn cho các đơn vị thông tin, các ý tưởng hoặc sự kiện nổi bật trong văn bản. Tiếp theo là giai đoạn phạm trù hóa, trong đó các mã có tính tương đồng về ý nghĩa sẽ được gộp lại thành các nhóm lớn hơn. Cuối cùng, nhà nghiên cứu sẽ khái quát hóa các phạm trù này thành những chủ đề cốt lõi mang tính lý luận. Chính sự chuyển hóa từ những câu nói cụ thể sang các chủ đề trừu tượng sẽ giúp bài nghiên cứu có được độ sâu học thuật, cho phép người nghiên cứu đóng góp những góc nhìn mới vào kho tàng tri thức hiện có.</p>
+<h2 id="ket-luan">Kết luận</h2>
+<p>Phỏng vấn sâu là một kỹ thuật đòi hỏi sự kiên trì và tinh tế của người cầm lái. Để không biến buổi làm việc thành một cuộc trò chuyện phiếm, người nghiên cứu phải kết hợp hài hòa giữa kỹ năng giao tiếp linh hoạt và sự nghiêm túc trong phương pháp luận. Khi người nghiên cứu biết cách khai thác các tầng nghĩa sâu kín, giữ vững sự trung lập và thực hiện mã hóa dữ liệu một cách khoa học, họ sẽ biến những lời kể bình dị thành những bằng chứng thép để chứng minh cho các luận điểm nghiên cứu của mình. Thành công của nghiên cứu định tính không nằm ở số lượng người được phỏng vấn, mà nằm ở độ sâu và tính hệ thống của những tri thức được bóc tách từ những cuộc đối thoại đó.</p>
+<hr />
+<p><strong>Nguồn:</strong> Archived from FB Research Group
+<strong>Ngày:</strong> 2026-05-04
+<strong>Chủ đề:</strong> Phương pháp nghiên cứu định tính (Qualitative Research)</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0110\u00e3 sao ch\u00e9p", "clipboard.copy": "Sao ch\u00e9p v\u00e0o b\u1ed9 nh\u1edb t\u1ea1m", "search.result.more.one": "1 t\u1eeb kh\u00e1c trong trang", "search.result.more.other": "# t\u1eeb kh\u00e1c trong trang", "search.result.none": "Kh\u00f4ng t\u00ecm th\u1ea5y t\u00e0i li\u1ec7u li\u00ean quan", "search.result.one": "1 t\u00e0i li\u1ec7u li\u00ean quan", "search.result.other": "# t\u00e0i li\u1ec7u li\u00ean quan", "search.result.placeholder": "Nh\u1eadp \u0111\u1ec3 b\u1eaft \u0111\u1ea7u t\u00ecm ki\u1ebfm", "search.result.term.missing": "Kh\u00f4ng", "select.version": "Ch\u1ecdn phi\u00ean b\u1ea3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
