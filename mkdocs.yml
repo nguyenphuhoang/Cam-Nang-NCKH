@@ -1,0 +1,11 @@
+site_name: Cẩm Nang Nghiên cứu Khoa học
+site_description: Tổng hợp tài liệu hướng dẫn Nghiên cứu khoa học từ tác giả Phạm Thu
+theme:
+  name: material
+  language: vi
+  palette:
+    primary: indigo
+    accent: deep orange
+nav:
+  - Trang chủ: index.md
+  - Bản đồ Bài viết: Pham_Thu_MOC.md
